@@ -19,7 +19,7 @@
   const HOST_ID = 'gm-gemini-chat-host';
   if (document.getElementById(HOST_ID)) return;
 
-  const API_KEY = 'AQ.Ab8RN6KsDSVd-HTSt5lFtriwxbKq-7VpHLJZUSlFuTKePxQofg';
+  const API_KEY = 'AQ.Ab8RN6IAsB74mmMuNoUpIwG8obAvK-7iP1b_5BZr0MFjIQNB4Q';
   const MAX_PAGE_CHARS = 12000;
   const MAX_IMAGES = 4;
   const MAX_IMAGE_BYTES = 400 * 1024;
